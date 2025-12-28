@@ -1,0 +1,45 @@
+.toggle {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-lg);
+}
+
+.toggle:hover {
+    transform: scale(1.1);
+    border-color: var(--accent);
+    box-shadow: 0 0 20px var(--accent-glow);
+}
+
+.icon {
+    font-size: 1.5rem;
+    transition: transform var(--transition-base);
+}
+
+.toggle:hover .icon {
+    transform: rotate(20deg);
+}
+
+@media (max-width: 768px) {
+    .toggle {
+        bottom: 1rem;
+        right: 1rem;
+        width: 45px;
+        height: 45px;
+    }
+
+    .icon {
+        font-size: 1.25rem;
+    }
+}
